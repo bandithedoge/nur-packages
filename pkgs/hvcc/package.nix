@@ -27,12 +27,12 @@ let
 in
 python3Packages.buildPythonPackage (finalAttrs: {
   pname = "hvcc";
-  version = "0.17.3";
+  version = "0.18.0";
   src = fetchFromGitHub {
     owner = "Wasted-Audio";
     repo = "hvcc";
     rev = "v${finalAttrs.version}";
-    hash = "sha256-pYGmc9ucEQLR4ufpe9yfnaQQo6AoCqCyhKeKUwcpUS0=";
+    hash = "sha256-ON5jTogyxc5yBloqxi36DCGzX1KEwOCVFuWZoqnpH6U=";
   };
 
   pyproject = true;
