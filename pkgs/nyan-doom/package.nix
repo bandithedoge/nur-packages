@@ -24,12 +24,12 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "nyan-doom";
-  version = "1.6.2";
+  version = "1.6.4";
   src = fetchFromGitHub {
     owner = "andrikpowell";
     repo = "nyan-doom";
     rev = "v${finalAttrs.version}";
-    hash = "sha256-t1gkaCz3fMlVIo4WKFZaT3PRBJo4DCZMFz935LPxubw=";
+    hash = "sha256-BG13F/GdZIr918mHqrXXXbsgH6J94yg8tqDYNduKSIo=";
   };
   sourceRoot = "source/prboom2";
 
