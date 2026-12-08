@@ -13,12 +13,12 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "partiels";
-  version = "2.6.0";
+  version = "3.0.0";
   src = fetchFromGitHub {
     owner = "Ircam-Partiels";
     repo = "Partiels";
     rev = finalAttrs.version;
-    hash = "sha256-uhVd8dHZduSf0JhDpGw/hWor5sDz1Ok1d7YNKTfv54A=";
+    hash = "sha256-U/mvRG4TAMXfIqS2XmZz1sB2Sh0JilexBz/C5gYHQzU=";
     fetchSubmodules = true;
   };
 
