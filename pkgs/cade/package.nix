@@ -9,12 +9,12 @@
 }:
 rustPlatform.buildRustPackage {
   pname = "cade";
-  version = "0.1.3-unstable-2026-12-02";
+  version = "0.1.3-unstable-2026-12-09";
   src = fetchFromGitHub {
     owner = "manic-systems";
     repo = "cade";
-    rev = "38ecbfb21331026f0be2bcec176b70de413f0cb1";
-    hash = "sha256-+uyu2bUW7d7xU9Q057geAi5yemTn0iv5cz+oYNysadY=";
+    rev = "e1ecd37caff8c21597e07dc2f59fb9b0515cb385";
+    hash = "sha256-0ei1gLUoRoohiAU8n7w9LYVBVTIsc9B0tbwTVA5lHgI=";
   };
 
   cargoHash = "sha256-xut2OmL0xPkRUOIHYomb/0k433FFJKESbx7W8XTbGn0=";
