@@ -4,13 +4,11 @@
   nix-update-script,
   stdenv,
 
-  SDL2,
-  SDL2_image,
-  SDL2_mixer,
   cmake,
   discord-rpc,
   fluidsynth,
   libGLU,
+  libebur128,
   libmad,
   libopenmpt,
   libsndfile,
@@ -18,8 +16,10 @@
   libvorbis,
   libzip,
   ninja,
+  openal,
   portmidi,
   rapidjson,
+  sdl3,
   zlib,
 }:
 stdenv.mkDerivation (finalAttrs: {
@@ -39,20 +39,20 @@ stdenv.mkDerivation (finalAttrs: {
   ];
 
   buildInputs = [
-    SDL2
-    SDL2_image
-    SDL2_mixer
     discord-rpc
     fluidsynth
     libGLU
+    libebur128
     libmad
     libopenmpt
     libsndfile
     libspng
     libvorbis
     libzip
+    openal
     portmidi
     rapidjson
+    sdl3
     zlib
   ];
 
