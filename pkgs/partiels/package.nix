@@ -6,10 +6,12 @@
 
   copyDesktopItems,
   git,
+  gtk3,
   juceCmakeHook,
   libjack2,
   libxi,
   makeDesktopItem,
+  webkitgtk_4_1,
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "partiels";
@@ -28,15 +30,14 @@ stdenv.mkDerivation (finalAttrs: {
     juceCmakeHook
   ];
 
+  cmakeFlags = [ "-DPARTIELS_BUILD_TAG=${finalAttrs.version}" ];
+
   buildInputs = [
+    gtk3
     libjack2
     libxi
+    webkitgtk_4_1
   ];
-
-  postPatch = ''
-    substituteInPlace Dependencies/ircam-vamp-extension/Source/IvePluginExtension.hpp \
-      --replace-fail "std::uint32_t" "uint32_t"
-  '';
 
   installPhase = ''
     runHook preInstall
