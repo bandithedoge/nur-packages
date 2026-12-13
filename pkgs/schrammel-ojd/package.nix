@@ -6,7 +6,10 @@
 
   cargo,
   juceCmakeHook,
+  libxi,
   rustPlatform,
+  rustc,
+  symlinkJoin,
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "schrammel-ojd";
@@ -20,7 +23,14 @@ stdenv.mkDerivation (finalAttrs: {
   };
 
   nativeBuildInputs = [
-    cargo
+    # resvg4juce really wants cargo and rustc binaries to be in the same directory
+    (symlinkJoin {
+      name = "cargo-rustc";
+      paths = [
+        cargo
+        rustc
+      ];
+    })
     juceCmakeHook
     rustPlatform.cargoSetupHook
   ];
@@ -31,6 +41,10 @@ stdenv.mkDerivation (finalAttrs: {
     sourceRoot = "source/" + finalAttrs.cargoRoot;
     hash = "sha256-GWdP3R36YGZeu///XEHLuRMT6jqgH5ogWk4/tLzDJY4=";
   };
+
+  buildInputs = [
+    libxi
+  ];
 
   passthru.updateScript = nix-update-script {
     extraArgs = [
