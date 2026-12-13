@@ -13,12 +13,12 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "schrammel-ojd";
-  version = "0.9.8-unstable-2026-12-12";
+  version = "0.9.9-unstable-2026-12-12";
   src = fetchFromGitHub {
     owner = "JanosGit";
     repo = "Schrammel_OJD";
-    rev = "fdadf5faa759812452f32ccea249bb299d87f511";
-    sha256 = "sha256-5oD7mtARRak2/EWUmWhN8s960kjr/8QkKEMWpFVcKqY=";
+    rev = "39c9939e59e170cc8fb817bddc3be069afbd6b81";
+    sha256 = "sha256-LLROxjnWjMTEvdizwPPWzBII2FWz9zHbqBsWtR0DW7U=";
     fetchSubmodules = true;
   };
 
