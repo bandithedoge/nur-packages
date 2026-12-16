@@ -41,7 +41,7 @@ stdenv.mkDerivation {
     owner = "DISTRHO";
     repo = "Cardinal";
     rev = "0a530b73273afc914ec71a78e9165cd28c53b599";
-    hash = "sha256-V+Y5XFaQADwowMyy8PDZ0T6yBC11hOpNRczQ3vzBp2M=";
+    hash = "sha256-SAokO5215+5TlBbH4YM7eaDnkn/jRkHCH0nsPhsR7mA=";
     fetchSubmodules = true;
     # bitbucket seems unreachable from github's hosted runners
     preFetch = ''
