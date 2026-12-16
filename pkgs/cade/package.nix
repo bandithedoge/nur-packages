@@ -9,15 +9,15 @@
 }:
 rustPlatform.buildRustPackage {
   pname = "cade";
-  version = "0.1.3-unstable-2026-12-09";
+  version = "0.1.3-unstable-2026-12-16";
   src = fetchFromGitHub {
     owner = "manic-systems";
     repo = "cade";
-    rev = "e1ecd37caff8c21597e07dc2f59fb9b0515cb385";
-    hash = "sha256-0ei1gLUoRoohiAU8n7w9LYVBVTIsc9B0tbwTVA5lHgI=";
+    rev = "caa3270be0f682d6a5518155c280e493a4e327af";
+    hash = "sha256-UolrJLzJ4V/rM19fcsq6pra86emS5S+y7Ilh5AIGh6Q=";
   };
 
-  cargoHash = "sha256-xut2OmL0xPkRUOIHYomb/0k433FFJKESbx7W8XTbGn0=";
+  cargoHash = "sha256-CJbWZN74kfQsAPjB4uwkHuAnodIt0O8q/78hjKD5toc=";
 
   nativeBuildInputs = [ pkg-config ];
 
