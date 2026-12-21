@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "f5c5c5c1a891b1c94372cdca44f3645d6f26bfe2",
-      "url": "https://github.com/AnirudhG07/archivemount.yazi/archive/f5c5c5c1a891b1c94372cdca44f3645d6f26bfe2.tar.gz",
-      "hash": "sha256-J+D4kmbtRcgYuLEOknAZ4pwWeJkxY3gpEDDfUTGUajA="
+      "revision": "a3d3a658c0fe050938b129e9a2d2ac78bfe07cd2",
+      "url": "https://github.com/AnirudhG07/archivemount.yazi/archive/a3d3a658c0fe050938b129e9a2d2ac78bfe07cd2.tar.gz",
+      "hash": "sha256-T5IQTQyRBnpagSA304jYM4pu8CvBYqyE9zMAlsxXjAo="
     },
     "augment-command.yazi": {
       "type": "Git",
