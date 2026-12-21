@@ -5,8 +5,10 @@
   rustPlatform,
 
   aws-lc,
+  cmake,
   perl,
   pkg-config,
+  zstd,
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "maki";
@@ -21,12 +23,16 @@ rustPlatform.buildRustPackage (finalAttrs: {
   cargoHash = "sha256-GOBb9GM3qN0TdIKrj4cMLL2v9Te+uL0gm1Osmbmq8c4=";
 
   nativeBuildInputs = [
+    cmake
     perl
     pkg-config
   ];
 
+  dontUseCmakeConfigure = true;
+
   buildInputs = [
     aws-lc
+    zstd
   ];
 
   passthru.updateScript = nix-update-script { };
