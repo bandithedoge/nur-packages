@@ -61,9 +61,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "39d8c4f0d1b6f5ed6630cb946b2b700e76f37aa1",
-      "url": "https://github.com/carlos-algms/agentic.nvim/archive/39d8c4f0d1b6f5ed6630cb946b2b700e76f37aa1.tar.gz",
-      "hash": "sha256-n6ojRFdTP9/4dSjVSNYPdb9SFNPx3IId4DWt6A7jf08="
+      "revision": "cbc1fc974aca2891fe3e50c37e0f9458de3bef79",
+      "url": "https://github.com/carlos-algms/agentic.nvim/archive/cbc1fc974aca2891fe3e50c37e0f9458de3bef79.tar.gz",
+      "hash": "sha256-2FNRVbzJfrnrWTdGyFZ4x4MkDAup7vl+uwWKWkEs9Ts="
     },
     "better-comments.nvim": {
       "type": "Git",
