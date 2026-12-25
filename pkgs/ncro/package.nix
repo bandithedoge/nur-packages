@@ -11,15 +11,15 @@
 }:
 rustPlatform.buildRustPackage.override { stdenv = clangStdenv; } (finalAttrs: {
   pname = "ncro";
-  version = "2.4.0";
+  version = "2.5.0";
   src = fetchFromGitHub {
     owner = "manic-systems";
     repo = "ncro";
     rev = "v${finalAttrs.version}";
-    hash = "sha256-xuMwlDKryFsd+wYA1sQSJZWoU4f+c3/tqs2rb8sSfXg=";
+    hash = "sha256-W0ktFQ/i5jd38kFHSy1Q2BlSSnXmc3tKWtcn4OewK/U=";
   };
 
-  cargoHash = "sha256-twPCq6VEAWezccoP4c/UqIgIgseXwQa60zxHsZE4fbU=";
+  cargoHash = "sha256-XJuSiFRarxdog3KXRWmSvjZcBFUjRO1JHjgV6o+Zzfw=";
 
   nativeBuildInputs = [
     pkg-config
