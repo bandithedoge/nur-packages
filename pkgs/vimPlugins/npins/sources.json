@@ -412,9 +412,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "108c144142a700f3d54a5e91b79dec05ab009ea6",
-      "url": "https://github.com/sudo-tee/opencode.nvim/archive/108c144142a700f3d54a5e91b79dec05ab009ea6.tar.gz",
-      "hash": "sha256-5VMoHEfmcpnPv4WA1X7y1VX2gQaFJB9qfS7eDmkmc3w="
+      "revision": "10c01c85fca1685e6e24585140e32122b289ef77",
+      "url": "https://github.com/sudo-tee/opencode.nvim/archive/10c01c85fca1685e6e24585140e32122b289ef77.tar.gz",
+      "hash": "sha256-eE6XeYCq4lUhEzBB7ATymtAfLoCSZZuit6P9jhtGlEs="
     },
     "org-bullets.nvim": {
       "type": "Git",
