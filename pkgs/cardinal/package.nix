@@ -36,12 +36,12 @@ let
 in
 stdenv.mkDerivation {
   pname = "cardinal";
-  version = "26.02-unstable-2026-12-24";
+  version = "26.02-unstable-2026-12-26";
   src = fetchFromGitHub {
     owner = "DISTRHO";
     repo = "Cardinal";
-    rev = "c4bbb484d39d21ba7fa53fc168ba1a51fef6b4f5";
-    hash = "sha256-dLnCspsv1SQZDcUYhS0HFzwvcMkGd6HkQbwM4WfbqYo=";
+    rev = "6bd694f86be93d599da4b3c6d6a18dceee38a201";
+    hash = "sha256-OVUIytGqgf6Ja4wLy/g8RUcrMADmM7RfKHfHhXtvl6s=";
     fetchSubmodules = true;
     # bitbucket seems unreachable from github's hosted runners
     preFetch = ''
