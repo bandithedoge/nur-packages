@@ -9,7 +9,7 @@
   symlinkJoin,
 }:
 let
-  version = "7.2.0-unstable-2026-12-27";
+  version = "7.3.0-unstable-2026-12-27";
 
   src = fetchFromGitHub {
     owner = "bethington";
