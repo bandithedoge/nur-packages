@@ -568,9 +568,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "cecd6b748107d9da1f7b4ca03ef95f1f71d93b8f",
-      "url": "https://github.com/luckasRanarison/tree-sitter-hypr/archive/cecd6b748107d9da1f7b4ca03ef95f1f71d93b8f.tar.gz",
-      "hash": "sha256-0zvb1XwqKuf8E5wLHOXBf/WwqNZeRhiyOh8bH+dxP4s="
+      "revision": "e4f30407068eb1d1a077822668bb3f2add888124",
+      "url": "https://github.com/luckasRanarison/tree-sitter-hypr/archive/e4f30407068eb1d1a077822668bb3f2add888124.tar.gz",
+      "hash": "sha256-1o6AMI9q8YRIAkvuwmR1vRTpzNTIgpKDKlut8ocWxmo="
     },
     "ucw.nvim": {
       "type": "Git",
