@@ -26,6 +26,10 @@ stdenv.mkDerivation (finalAttrs: {
   };
 
   patches = [
+    (fetchpatch {
+      url = "https://github.com/dsp56300/gearmulator/commit/f42a4156571ab35493a8c7080e681ee9f0f5238f.patch";
+      hash = "sha256-zH2amj+sEnu03vRDt5yIF0mOsZA4IpztoiI+ebXHOf4=";
+    })
   ];
 
   nativeBuildInputs = [
