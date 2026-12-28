@@ -6,15 +6,15 @@
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "valafmt";
-  version = "0-unstable-2026-12-23";
+  version = "0-unstable-2026-12-28";
   src = fetchFromGitHub {
     owner = "Aylur";
     repo = "valafmt";
-    rev = "ecf2266adda79aad6e4135aa749cd4751e02ccbe";
-    hash = "sha256-tGVfJbNs0aQUYvgXPuX7atP1/3qtOQVmoyZmFmgq1DQ=";
+    rev = "c090d52495f7785f8442bdd6d25a28a46e09fc10";
+    hash = "sha256-X+mPfDN3DdqP51mIwxg7rlXAkm5dWrvTAVV9opZrPo0=";
   };
 
-  cargoHash = "sha256-dsPGGxY7KCPPzLtNhJw+JEKVjl2yOsUW5sO/B8WPtIk=";
+  cargoHash = "sha256-55Q5HUjktaVyw3ldeI1YgFi63xAsIZE4Z/Rj4+hwEdQ=";
 
   passthru.updateScript = nix-update-script {
     extraArgs = [
