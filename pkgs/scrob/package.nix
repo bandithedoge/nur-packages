@@ -7,13 +7,13 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "scrob";
-  version = "0.3.3";
+  version = "0.4.0";
   src = fetchFromGitea {
     domain = "codeberg.org";
     owner = "bandithedoge";
     repo = "scrob";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-ydZEBV0nMLMGneaGZgfvluIId84d/PIxwzVvOscp7P0=";
+    hash = "sha256-UcjjCkpWGt8g732hWXb5AO+kvIEYhwnWBHpCQj4HXOc=";
   };
 
   nativeBuildInputs = [
@@ -22,7 +22,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   zigDeps = zig_0_16.fetchDeps {
     inherit (finalAttrs) pname version src;
-    hash = "sha256-GRyzZWJMYaVkhYDkaW4BQA7/EBbLVrqsPkQtjVGvLqM=";
+    hash = "sha256-+zLZ3cjtcutgcGrjy3BH/4iCs30GLDd2URRqa3eVyrQ=";
   };
 
   zigBuildFlags = [ "--release=fast" ];
