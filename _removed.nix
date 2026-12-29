@@ -4,6 +4,7 @@
   [ "digits-bin" ]
   [ "fennel-language-server" ]
   [ "firefoxAddons" ]
+  [ "hise" ]
   [ "just-a-sample-bin" ]
   [ "kiwmi" ]
   [ "klknn" ]
