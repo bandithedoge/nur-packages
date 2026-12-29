@@ -6,6 +6,7 @@
 
   cmake,
   gtkmm4,
+  libadwaita,
   ninja,
   nlohmann_json,
   pkg-config,
@@ -28,6 +29,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   buildInputs = [
     gtkmm4
+    libadwaita
     nlohmann_json
   ];
 
