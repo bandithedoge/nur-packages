@@ -8,6 +8,7 @@
   [ "just-a-sample-bin" ]
   [ "kiwmi" ]
   [ "klknn" ]
+  [ "mod-desktop-bin" ]
   [ "quetzalcoatl-bin" ]
   [ "sable" ]
   [ "snyk-ls-bin" ]
