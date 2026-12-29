@@ -8,6 +8,7 @@
   pkg-config,
   sqlite,
   wild,
+  zstd,
 }:
 rustPlatform.buildRustPackage.override { stdenv = clangStdenv; } (finalAttrs: {
   pname = "ncro";
@@ -28,6 +29,7 @@ rustPlatform.buildRustPackage.override { stdenv = clangStdenv; } (finalAttrs: {
 
   buildInputs = [
     sqlite
+    zstd
   ];
 
   doCheck = false;
