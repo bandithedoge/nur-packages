@@ -3,7 +3,7 @@
   nix-update-script,
   stdenv,
   fetchFromGitea,
-  zig_0_16,
+  zig_0_17,
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "scrob";
@@ -17,10 +17,10 @@ stdenv.mkDerivation (finalAttrs: {
   };
 
   nativeBuildInputs = [
-    zig_0_16
+    zig_0_17
   ];
 
-  zigDeps = zig_0_16.fetchDeps {
+  zigDeps = zig_0_17.fetchDeps {
     inherit (finalAttrs) pname version src;
     hash = "sha256-+zLZ3cjtcutgcGrjy3BH/4iCs30GLDd2URRqa3eVyrQ=";
   };
