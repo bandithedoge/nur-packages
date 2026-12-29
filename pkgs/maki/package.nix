@@ -9,6 +9,7 @@
   perl,
   pkg-config,
   zstd,
+  writableTmpDirAsHomeHook,
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "maki";
@@ -37,10 +38,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
 
   passthru.updateScript = nix-update-script { };
 
-  checkFlags = [
-    "--skip=cmd::tui::tests"
-    "--skip=a_failed_print_run_exits_non_zero"
-  ];
+  useNextest = true;
 
   meta = {
     description = "Efficient AI coding agent extendable by neovim-like Lua plugins";
