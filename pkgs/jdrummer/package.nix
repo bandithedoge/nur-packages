@@ -4,8 +4,9 @@
   stdenv,
   nix-update-script,
 
-  juceCmakeHook,
   juce,
+  juceCmakeHook,
+  libxcb,
 }:
 stdenv.mkDerivation {
   pname = "jdrummer";
@@ -19,6 +20,10 @@ stdenv.mkDerivation {
 
   nativeBuildInputs = [
     juceCmakeHook
+  ];
+
+  buildInputs = [
+    libxcb
   ];
 
   cmakeFlags = [
